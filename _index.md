@@ -8,6 +8,4 @@ page_template = "single_comment.html"
 enabled = false
 +++
 
-# All Comments
-
 Below is a tabular listing of all comments in reverse chronological order, built using [r3ply](https://r3ply.com).
